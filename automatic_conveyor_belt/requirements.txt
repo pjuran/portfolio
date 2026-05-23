@@ -1,0 +1,8 @@
+# automatic_conveyor_belt — Raspberry Pi 5 sorting/counting application.
+# Tested with Python 3.11 on Raspberry Pi OS.
+
+opencv-contrib-python>=4.9
+numpy>=1.26
+flask>=3.0
+pyserial>=3.5
+pypylon>=3.0          # Basler camera SDK Python bindings

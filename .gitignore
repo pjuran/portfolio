@@ -1,0 +1,72 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Virtualenvs
+.venv/
+venv/
+env/
+ENV/
+
+# --- Secrets & local config ---
+.env
+.env.local
+.env.*.local
+config.json
+**/config.json
+!**/config.example.json
+
+# --- ML artefacts & datasets ---
+*.pkl
+*.joblib
+*.h5
+*.onnx
+mlruns/
+mlartifacts/
+Synthetic_dataset.csv
+
+# --- Logs / debug images ---
+*.log
+debug_*.jpg
+debug_*.png
+
+# --- Qt / C++ build outputs ---
+build/
+build-*/
+*.user
+*.user.*
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+Makefile
+*.o
+*.obj
+*.exe
+*.out
+
+# --- MATLAB ---
+*.asv
+*.mexw*
+*.mexa64
+*.mexmaci64
+slprj/
+
+# --- Arduino / PlatformIO ---
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# --- IDEs / OS ---
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

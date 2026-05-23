@@ -1,0 +1,11 @@
+# data_analysis — Python sub-projects (PCA, NLP, Titanic EDA).
+# Tested with Python 3.11.
+
+numpy>=1.26
+pandas>=2.1
+matplotlib>=3.8
+scikit-learn>=1.4
+jupyterlab>=4.0
+
+# Sentiment analysis (nlp.ipynb)
+nltk>=3.8

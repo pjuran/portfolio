@@ -1,0 +1,5 @@
+# Mission-control PC application for the ESP32 robot vehicle.
+# Tested with Python 3.11.
+
+opencv-contrib-python>=4.9   # contrib build is required for cv2.aruco
+numpy>=1.26
